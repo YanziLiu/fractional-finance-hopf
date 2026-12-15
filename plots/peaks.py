@@ -10,7 +10,7 @@ def peaks():
     fig.subplots_adjust(left=.079,right=.977,bottom=.115,top=.935,hspace=.59,wspace=.25)
     a,b,c,d=axes.ravel()
     for ax,lab in zip(axes.ravel(),'abcd'):
-        letter(ax,lab)
+        letter(ax,lab).set_fontsize(9.2)
         ax.xaxis.set_minor_locator(AutoMinorLocator(5))
         ax.tick_params(which='major',labelsize=9.2)
         ax.tick_params(which='minor',length=1.45)
@@ -37,14 +37,14 @@ def peaks():
         ax.plot(t,x,lw=.77,c=BLUE)
         ax.plot(t[mx],x[mx],marker='o',mfc=RED,mec=RED,mew=.36,ls='',ms=2.95)
         ax.set(xlim=(6900,7000),xticks=np.arange(6900,7001,25),ylim=(-1.68,1.68),yticks=[-1,0,1],xlabel=r'$t$',ylabel=r'$x$')
-        ax.text(.50,1.04,r'$p=%.3f$'%p,ha='center',va='bottom',fontsize=8.6,transform=ax.transAxes)
+        ax.text(.50,1.04,r'$p=%.3f$'%p,ha='center',va='bottom',fontsize=9.2,transform=ax.transAxes)
     save(fig,'peaks')
 
 def orbits():
     fig,axes=plt.subplots(2,3,figsize=(6.45,3.72))
     fig.subplots_adjust(left=.074,right=.986,bottom=.112,top=.936,hspace=.535,wspace=.245)
     for i,(ax,p) in enumerate(zip(axes.ravel(),(2.05,2.114,2.138,2.14,2.156,2.24))):
-        letter(ax,'abcdef'[i])
+        letter(ax,'abcdef'[i]).set_fontsize(9.2)
         ax.tick_params(which='major',labelsize=9.2)
         ax.text(.52,1.035,r'$p=%.3f$'%p,ha='center',va='bottom',transform=ax.transAxes,fontsize=9.2)
         _,t,x,y,z=rows(f'sel{p}_trace')
