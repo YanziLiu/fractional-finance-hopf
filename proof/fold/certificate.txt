@@ -1,0 +1,31 @@
+python-flint 0.6.0 precision 224 bits
+uniform self-map and Lipschitz tests passed
+sigma Lipschitz bound [0.2780882353 +/- 5.89e-12] tail Lipschitz bound [0.3336894737 +/- 1.58e-11]
+p target = [0.9984783258930334074268808 +/- 3.40e-26] p target - pH = [1.256527601138979e-9 +/- 6.23e-26]
+P(center) - P(endpoint) [9.730940e-45 +/- 1.59e-52]
+P(center) - P(endpoint) [9.730938e-45 +/- 3.97e-52]
+P'' [-7.7847513 +/- 1.87e-8]
+q [1.4039107027019205e-5 +/- 4.54e-22] sigma [0.08123818582438420424 +/- 8.79e-21] epsilon [1.395043e-20 +/- 3.58e-29]
+Cauchy remainder for coefficients [1.22071e-13 +/- 2.67e-19]
+A [0.027711102857 +/- 7.95e-13] D [4.200777e-6 +/- 6.54e-13]
+log10 scale [-278.39330 +/- 5.88e-6]
+log10 lambda -278.3934 (E - E0)/lambda [-9e-8 +/- 2.68e-9]
+log10 lambda -278.3932 (E - E0)/lambda [8e-8 +/- 6.51e-9]
+log10 lambda -279 (E - E0)/lambda [-0.00053622 +/- 3.17e-9]
+log10 lambda -278 (E - E0)/lambda [0.00034215 +/- 6.53e-9]
+outer offset [1.0000e-276 +/- 3e-285] E0 lower bound [1.68000e-282 +/- 3e-292] maximal loss [5.6936e-283 +/- 7.95e-288]
+P(center) - P(endpoint) [-9.62879e-45 +/- 1.16e-51]
+P(center) - P(endpoint) [-9.628791e-45 +/- 6.52e-52]
+P'' [7.703032 +/- 5.87e-7]
+q [2.6992093275480859e-5 +/- 2.95e-22] sigma [0.0817228887606456834 +/- 5.08e-20] epsilon [1.402626e-20 +/- 4.47e-27]
+Cauchy remainder for coefficients [1.22071e-13 +/- 2.67e-19]
+A [0.028209720930 +/- 8.79e-13] D [8.171561e-6 +/- 4.95e-13]
+log10 scale [-257.89421 +/- 2.43e-6]
+log10 lambda -257.8943 (E - E0)/lambda [-8e-8 +/- 1.96e-9]
+log10 lambda -257.8941 (E - E0)/lambda [1e-7 +/- 3.20e-9]
+log10 lambda -259 (E - E0)/lambda [-0.00100282 +/- 4.01e-9]
+log10 lambda -257 (E - E0)/lambda [0.00078571 +/- 2.10e-9]
+outer offset [1.0000e-255 +/- 3e-264] E0 lower bound [1.68000e-261 +/- 3e-271] maximal loss [1.8290e-262 +/- 1.24e-267]
+PASS: one small positive real zero at each fold, two on the adjacent stated
+positive-slope intervals, an intervening double zero before the outer offset
+and none with the investment perturbation mean frozen.

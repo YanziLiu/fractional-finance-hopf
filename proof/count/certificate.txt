@@ -1,0 +1,13 @@
+python-flint 0.6.0 precision 224 bits
+uniform self-map and Lipschitz tests passed
+sigma Lipschitz bound [0.2780882353 +/- 5.89e-12] tail Lipschitz bound [0.3336894737 +/- 1.58e-11]
+p target = [0.9984783258930334074268808 +/- 3.40e-26] p target - pH = [1.256527601138979e-9 +/- 6.23e-26]
+Complex contraction factors [0.3507352941 +/- 1.77e-11] [0.4251222857 +/- 1.43e-11] center displacement [0.08882352941 +/- 1.77e-12] [0.09994285714 +/- 2.86e-12]
+Complex continuation and even-mode exclusion passed
+leading [1204577.98246447024 +/- 4.53e-12] correction [5.2e+4 +/- 2.51e+2] truncation [0.00180345438782875345059071012295572611323300788058063490548504798297 +/- 1.72e-69]
+min [1.153e+6 +/- 6.06e+2]
+max [1.257e+6 +/- 6.73e+2]
+fold u = 1.40391070 +/-1e-7  scaled displacement [0.756240188876 +/- 3.77e-13]
+fold u = 2.69920933 +/-1e-7  scaled displacement [-1.409185769835 +/- 3.71e-13]
+scaled width [2.165425958711 +/- 4.56e-13]
+PASS: exactly three in the normalized box throughout the certified band.

@@ -1,0 +1,10 @@
+python-flint 0.6.0 precision 224 bits
+uniform self-map and Lipschitz tests passed
+sigma Lipschitz bound [0.2780882353 +/- 5.89e-12] tail Lipschitz bound [0.3336894737 +/- 1.58e-11]
+p target = [0.9984783258930334074268808 +/- 3.40e-26] p target - pH = [1.256527601138979e-9 +/- 6.23e-26]
+P(q)-p* at bracket endpoint [3e-28 +/- 3.95e-29]
+P(q)-p* at bracket endpoint [-4e-28 +/- 1.80e-29]
+q [1.91872152852323657e-5 +/- 2.01e-23] sigma [0.08143115333213127737 +/- 1.69e-21] epsilon [2.09710e-21 +/- 1.68e-27]
+lambda 5.66e-10 1e24 times determinant [-1.1e+1 +/- 0.248]
+lambda 5.67e-10 1e24 times determinant [5e+0 +/- 0.447]
+PASS: the exact Weyl linearization has a real exponent in (5.66e-10,5.67e-10).

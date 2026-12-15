@@ -1,0 +1,31 @@
+python-flint 0.6.0 precision 224 bits
+uniform self-map and Lipschitz tests passed
+sigma Lipschitz bound [0.2780882353 +/- 5.89e-12] tail Lipschitz bound [0.3336894737 +/- 1.58e-11]
+p target = [0.9984783258930334074268808 +/- 3.40e-26] p target - pH = [1.256527601138979e-9 +/- 6.23e-26]
+Complex contraction factors [0.3507352941 +/- 1.77e-11] [0.4251222857 +/- 1.43e-11] center displacement [0.08882352941 +/- 1.77e-12] [0.09994285714 +/- 2.86e-12]
+Complex continuation and even-mode exclusion passed
+M5 [1.664965528856598 +/- 1.72e-16] target [5.9999999999999790154 +/- 4.67e-20]
+center displacement [0.09403732000 +/- 4.20e-12] [0.1019738520 +/- 2.36e-11]
+closed-loop bounds passed
+truncation 3 0 [1.6014e-8 +/- 1.16e-13]
+global 3 0 [5.503413389 +/- 4.53e-10] [6.015847480 +/- 5.95e-11]
+truncation 2 1 [4.6752e-13 +/- 1.75e-18]
+global 2 1 [11.99996145 +/- 1.80e-9] [12.90674196 +/- 3.87e-9]
+truncation 2 0 [1.5119e-12 +/- 2.48e-17]
+global 2 0 [-12.02722438 +/- 7.98e-10] [9.266250144 +/- 4.17e-10]
+truncation 1 0 [8.6702e-17 +/- 4.08e-22]
+truncation 0 0 [4.8488e-20 +/- 4.19e-25]
+event 0 [0.01598371424000 +/- 3e-19] gap at center [-4.052945e-9 +/- 4.56e-16]
+event 0 [0.01598371444000 +/- 3e-19] gap at center [3.859950e-9 +/- 4.67e-16]
+event 1 [0.04892551972000 +/- 3e-19] gap at center [-2.444138e-9 +/- 3.97e-16]
+event 1 [0.04892551992000 +/- 3e-19] gap at center [2.316987e-9 +/- 3.78e-16]
+event 0 [0.02475759748000 +/- 3e-19] gap at center [-3.602104e-9 +/- 2.23e-16]
+event 0 [0.02475759768000 +/- 3e-19] gap at center [3.716030e-9 +/- 3.40e-16]
+event 0 [0.007807005110000 +/- 3e-20] gap at center [-4.201732e-9 +/- 3.58e-16]
+event 0 [0.007807005310000 +/- 3e-20] gap at center [4.232815e-9 +/- 4.41e-16]
+levels at 0.03 [6.7632970075 +/- 3.34e-11] [6.5211212948 +/- 1.17e-11] width [5.071674455e-11 +/- 3.91e-21]
+amplitude .03 0.00610248937 -1 [-1.212561000e-8 +/- 1.83e-18]
+amplitude .03 0.00610248937 1 [4.641082421e-9 +/- 3.36e-19]
+amplitude .06 0.00594087553 -1 [-9.428079390e-9 +/- 3.73e-19]
+amplitude .06 0.00594087553 1 [1.060705285e-8 +/- 4.55e-18]
+PASS: cusp, three fixed-level events, residual width and two amplitudes.

@@ -1,0 +1,20 @@
+python-flint 0.6.0 precision 224 bits
+uniform self-map and Lipschitz tests passed
+sigma Lipschitz bound [0.2780882353 +/- 5.89e-12] tail Lipschitz bound [0.3336894737 +/- 1.58e-11]
+p target = [0.9984783258930334074268808 +/- 3.40e-26] p target - pH = [1.256527601138979e-9 +/- 6.23e-26]
+Diagonal lower bounds (large/small symbols) [0.0013881259 +/- 4.62e-11] [0.0010709660 +/- 3.66e-11] vs [0.00091000 +/- 3e-13]
+Odd tail gap and contraction [0.0097865532 +/- 4.68e-11] [0.10208825 +/- 4.47e-9]
+Matrix norm and mean Lipschitz bound [0.014028193 +/- 5.06e-11] [0.0015977937 +/- 3.18e-11]
+Cauchy errors for E0 and A [1.613120e-16 +/- 2e-27] [3.226240e-15 +/- 2e-26]
+u center 1.0030365550273450 endpoint signs [-4.003398e-26 +/- 4.19e-33] [4.196351e-26 +/- 2.11e-33]
+omega [0.07830295557064 +/- 4.38e-15] 1e11 E0 [1.3976 +/- 8.92e-5] A [0.0275570 +/- 7.15e-8]
+u center 1.9187215285232366 endpoint signs [1.692001e-26 +/- 4.89e-34] [-3.117473e-26 +/- 4.60e-33]
+omega [0.07863930781234 +/- 6.14e-16] 1e11 E0 [-1.581 +/- 3.12e-4] A [0.027909 +/- 2.49e-7]
+u center 3.2354879761845729 endpoint signs [-7.626720e-26 +/- 3.70e-34] [4.004873e-26 +/- 2.94e-34]
+omega [0.07912069747018 +/- 2.72e-15] 1e11 E0 [6.525 +/- 4.48e-4] A [0.028416 +/- 6.59e-7]
+Uniform remainder / |lambda| on half-annulus [0.01911565156 +/- 1.20e-12]
+Fold omega [0.0784503671091 +/- 9.50e-15] p-pH [1.3321516e-9 +/- 2.01e-17] A [0.0277111 +/- 1.06e-8]
+Fold omega [0.0789249671894 +/- 8.07e-15] p-pH [1.1156090e-9 +/- 2.42e-17] A [0.0282097 +/- 3.60e-8]
+Fold scaled angular remainder [4.9195788e-10 +/- 3.32e-18] vs [0.00023581511 +/- 1.59e-12]
+PASS: 0, 1, 0 growing Hill exponents at the center, one at each fold
+using fold:finite. Only the phase mode remains on the imaginary axis.

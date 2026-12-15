@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these computations or data, please cite this version."
+type: software
+title: "Fractional Ma–Chen financial system: numerical data and code"
+authors:
+  - family-names: Liu
+    given-names: Yanzi
+  - family-names: Tong
+    given-names: Jiachi
+  - family-names: Shi
+    given-names: Min
+version: 1.0.0
+date-released: 2026-12-15
+repository-code: "https://github.com/YanziLiu/fractional-finance-hopf"
+url: "https://github.com/YanziLiu/fractional-finance-hopf/tree/v1.0.0"

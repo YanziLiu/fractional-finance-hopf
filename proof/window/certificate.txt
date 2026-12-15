@@ -1,0 +1,19 @@
+python-flint 0.6.0 precision 192 bits
+rho [0.05532972074249362 +/- 3.44e-18] pH [1.001948363821666 +/- 1.66e-18]
+D lower bound [0.83692664 +/- 4.12e-9]
+G lower bound [0.021747773 +/- 4.27e-10]
+LT upper bound [0.65904809 +/- 1.18e-9]
+Lp upper bound [0.022796612 +/- 1.63e-10]
+norm upper bound [0.044703932 +/- 7.19e-11]
+defect upper bound [0.0029136930 +/- 2.93e-11]
+bounds on signed clearance from the certified polygon
+sigma .061 minimum margin in units of 1e-6 exceeds [0.084150864 +/- 2.10e-10]
+sigma .072 minimum margin in units of 1e-6 exceeds [0.10022635 +/- 3.56e-9]
+sigma .079 minimum margin in units of 1e-6 exceeds [1.9058456 +/- 4.91e-8]
+PASS: at least three periodic Weyl profiles throughout the polygon.
+b=.2678, level=4: sigma center, A1 and model period
+.0577731194 [0.0102261 +/- 6.83e-8] [122.47538 +/- 5.85e-6]
+.0663241895 [0.0223972 +/- 6.78e-8] [106.07302 +/- 5.31e-6]
+.0756177117 [0.0316487 +/- 1.77e-8] [92.52953 +/- 1.46e-6]
+p4^2-3*p2*p6 upper bound [-63833.01132 +/- 3.57e-6]
+PASS: the Taylor cubic is strictly increasing for b in [.2677,.2679].
